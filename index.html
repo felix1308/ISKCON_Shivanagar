@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISKCON Shivanagar | Hare Krishna Temple</title>
+  <meta name="description" content="ISKCON Shivanagar, a Hare Krishna temple. Darshan and arati timings, events and festivals, seva and donations, volunteering and visitor information.">
+  <meta name="theme-color" content="#2b1406">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ISKCON Shivanagar, home">
+        <img class="brand-logo" src="assets/images/logo.png" alt="" width="512" height="443">
+        <span class="brand-text">
+          <strong>ISKCON Shivanagar</strong>
+          <small><span aria-hidden="true">✦</span> Hare Krishna Temple</small>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a class="nav-link is-active" href="#top">Home</a>
+        <a class="nav-link" href="#darshan">Daily Darshan</a>
+        <a class="nav-link" href="#timings">Temple Timings</a>
+        <a class="nav-link" href="#events">Events</a>
+        <a class="nav-link" href="#volunteer">Volunteers</a>
+        <a class="nav-pill" href="#membership">Life Membership</a>
+        <a class="btn btn-donate btn-small" href="#donate">Donations</a>
+      </nav>
+      <p class="status-pill" id="temple-status" data-state="closed"><span class="dot" aria-hidden="true"></span><span>Checking</span></p>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero-geometry" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="#f2c14e" stroke-width="1.2">
+          <circle cx="400" cy="400" r="360" stroke-dasharray="4 10"></circle>
+          <circle cx="400" cy="400" r="280"></circle>
+          <circle cx="400" cy="400" r="200" stroke-dasharray="2 8"></circle>
+          <polygon points="400,60 500,300 740,300 550,450 620,700 400,560 180,700 250,450 60,300 300,300"></polygon>
+          <polygon points="400,140 470,330 660,330 510,440 565,630 400,520 235,630 290,440 140,330 330,330"></polygon>
+        </g>
+      </svg>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow-pill"><span aria-hidden="true">✦</span> Welcome to ISKCON Shivanagar</p>
+          <h1 id="hero-title">Find Peace<br><span class="gold-text">in Devotion</span></h1>
+          <div class="ornament" aria-hidden="true"><span></span></div>
+          <p class="hero-sub">Home to our deities and a community of devotees. Join us for darshan, arati, kirtan and prasadam, and experience the peace of Krishna consciousness.</p>
+          <div class="hero-actions">
+            <a class="btn btn-green" href="#seva">Explore Nitya Seva <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#visit">Plan your visit</a>
+          </div>
+        </div>
+        <figure class="arch-figure">
+          <div class="arch-frame">
+            <div class="arch-photo" style="background-image: url('assets/images/hero.jpg'), var(--media-fallback)" role="img" aria-label="Deities on the altar"></div>
+          </div>
+          <figcaption class="arch-caption">
+            <span class="kicker">Darshan</span>
+            <strong>Main Deities</strong>
+            <span>ISKCON Shivanagar</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="seva" aria-labelledby="seva-title">
+      <div class="container narrow center">
+        <p class="eyebrow">A daily offering of devotion</p>
+        <h2 id="seva-title">Nitya Seva</h2>
+        <p class="lead">Make devotion a part of every day. Offer a small amount each month and take part in the temple's daily service.</p>
+        <blockquote class="verse-card">
+          <p class="sanskrit">यत्करोषि यदश्नासि यज्जुहोषि ददासि यत्।<br>यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम्॥</p>
+          <p class="verse-en">Whatever we do, eat, offer or give can become a loving offering to Krishna.</p>
+          <footer>Bhagavad-gita 9.27</footer>
+        </blockquote>
+        <a class="btn btn-primary" href="#donate">Join Nitya Seva</a>
+      </div>
+    </section>
+
+    <section class="membership" id="membership" aria-labelledby="membership-title">
+      <div class="container membership-grid">
+        <div>
+          <p class="eyebrow eyebrow-light">Life Patron Membership</p>
+          <h2 id="membership-title">Become a lifelong patron</h2>
+          <p>Your membership supports spiritual education, prasadam distribution and community programs, and brings Krishna's blessings to your family every year.</p>
+          <ul class="checks">
+            <li>Set of sacred books</li>
+            <li>Annual puja on your special day</li>
+            <li>Invitations to major festivals</li>
+            <li>Tax receipt where applicable</li>
+          </ul>
+          <p class="price"><strong>₹5,555</strong> once in a lifetime</p>
+          <p>Pay at once, at the temple, or in instalments.</p>
+          <a class="btn btn-gold" href="#">Enrol now</a>
+        </div>
+        <div class="member-card" aria-hidden="true">
+          <p class="member-top">ISKCON Shivanagar</p>
+          <div>
+            <p class="member-title">Life Patron</p>
+            <p class="member-meta">Member no. ••••</p>
+          </div>
+          <div>
+            <p class="member-name">Your name here</p>
+            <p class="member-meta">Member since <span data-year>2026</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="deities" aria-labelledby="deities-title">
+      <div class="container">
+        <header class="section-head center">
+          <p class="eyebrow">Sacred altars</p>
+          <h2 id="deities-title">Our beloved deities</h2>
+          <p class="lead">Take darshan of the Lordships, who receive loving worship throughout the day.</p>
+        </header>
+        <div class="deity-grid">
+          <article class="deity-card">
+            <div class="arch-photo" style="background-image: url('assets/images/deity-1.jpg'), var(--media-fallback)" role="img" aria-label="Deity 1"></div>
+            <p class="kicker">Lordship 1</p>
+            <h3>Deity name</h3>
+            <p>A short description of this deity and their significance for devotees.</p>
+          </article>
+          <article class="deity-card">
+            <div class="arch-photo" style="background-image: url('assets/images/deity-2.jpg'), var(--media-fallback)" role="img" aria-label="Deity 2"></div>
+            <p class="kicker">Lordship 2</p>
+            <h3>Deity name</h3>
+            <p>A short description of this deity and their significance for devotees.</p>
+          </article>
+          <article class="deity-card">
+            <div class="arch-photo" style="background-image: url('assets/images/deity-3.jpg'), var(--media-fallback)" role="img" aria-label="Deity 3"></div>
+            <p class="kicker">Lordship 3</p>
+            <h3>Deity name</h3>
+            <p>A short description of this deity and their significance for devotees.</p>
+          </article>
+          <article class="deity-card">
+            <div class="arch-photo" style="background-image: url('assets/images/deity-4.jpg'), var(--media-fallback)" role="img" aria-label="Deity 4"></div>
+            <p class="kicker">Lordship 4</p>
+            <h3>Deity name</h3>
+            <p>A short description of this deity and their significance for devotees.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gita-band" aria-labelledby="gita-title">
+      <div class="container narrow center">
+        <p class="eyebrow eyebrow-light">Daily Bhagavad-gita wisdom</p>
+        <h2 id="gita-title">Bhagavad-gita 9.26</h2>
+        <p class="sanskrit">पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।<br>तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः॥</p>
+        <p class="verse-en">Offer Krishna even a leaf, a flower, a fruit or some water with love, and He accepts it.</p>
+        <a class="btn btn-ghost" href="#">Read more</a>
+      </div>
+    </section>
+
+    <section class="section" id="darshan" aria-labelledby="darshan-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Daily darshan</p>
+          <h2 id="darshan-title">Today's darshan</h2>
+          <p class="date" id="today-date">Today</p>
+          <p class="lead">Photos from each day's darshan and alankaram are shared here, so you can see the Lordships even from home.</p>
+          <a class="btn btn-primary" href="#">View full gallery</a>
+        </div>
+        <div>
+          <div class="slot-wide" style="background-image: url('assets/images/darshan-1.jpg'), var(--media-fallback)" role="img" aria-label="Today's darshan"></div>
+          <div class="thumbs">
+            <div class="slot" style="background-image: url('assets/images/darshan-2.jpg'), var(--media-fallback)" role="img" aria-label="Darshan photo 2"></div>
+            <div class="slot" style="background-image: url('assets/images/darshan-3.jpg'), var(--media-fallback)" role="img" aria-label="Darshan photo 3"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="timings" aria-labelledby="timings-title">
+      <div class="container narrow">
+        <header class="section-head center">
+          <p class="eyebrow">Temple timings</p>
+          <h2 id="timings-title">Darshan and arati schedule</h2>
+          <p class="lead">Timings can change on festival days, so please check with the temple before you travel.</p>
+        </header>
+        <div class="open-hours">
+          <div><span>Morning darshan</span><strong>5:00 AM – 1:00 PM</strong></div>
+          <div><span>Evening darshan</span><strong>4:30 PM – 8:30 PM</strong></div>
+        </div>
+        <ol class="timeline">
+          <li><time>5:00 AM</time><div><h3>Mangala Arati</h3><p>The first arati of the morning, offered as the Deities are awakened.</p></div></li>
+          <li><time>5:30 AM</time><div><h3>Tulasi Arati and Japa</h3><p>Circumambulation of Tulasi Devi, followed by group chanting of the Holy Name.</p></div></li>
+          <li><time>7:30 AM</time><div><h3>Shringar Darshan and Guru Puja</h3><p>The Deities are dressed in fresh flowers and robes, followed by Guru Puja.</p></div></li>
+          <li><time>8:00 AM</time><div><h3>Srimad-Bhagavatam Class</h3><p>A spiritual lecture on the Srimad-Bhagavatam.</p></div></li>
+          <li><time>12:30 PM</time><div><h3>Raj Bhoga Arati</h3><p>The noon offering of prasadam to the Deities.</p></div></li>
+          <li><time>4:30 PM</time><div><h3>Afternoon darshan opens</h3><p>Darshan reopens for devotees and visitors.</p></div></li>
+          <li><time>6:30 PM</time><div><h3>Tulasi Puja and Bhagavad-gita Class</h3><p>An evening Tulasi arati, followed by a class on the Bhagavad-gita.</p></div></li>
+          <li><time>6:45 PM</time><div><h3>Gaura Arati and Kirtan</h3><p>An ecstatic evening arati with congregational kirtan.</p></div></li>
+          <li><time>8:20 PM</time><div><h3>Shayana Arati</h3><p>The final arati before the Deities rest for the night.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="events" aria-labelledby="events-title">
+      <div class="container">
+        <header class="section-head center">
+          <p class="eyebrow">Celebrations</p>
+          <h2 id="events-title">Events and festivals</h2>
+          <p class="lead">Join us for kirtan, lectures and a grand feast of prasadam. Dates follow the Vaishnava calendar.</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <p class="tag">Date TBA</p>
+            <h3>Janmashtami</h3>
+            <p>The appearance day of Lord Sri Krishna, celebrated with kirtan, abhishekam and a midnight arati.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Date TBA</p>
+            <h3>Gaura Purnima</h3>
+            <p>The appearance day of Sri Chaitanya Mahaprabhu, celebrated with kirtan and a festive feast.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Date TBA</p>
+            <h3>Rama Navami</h3>
+            <p>The appearance day of Lord Sri Ramachandra, honored with kirtan, classes and prasadam.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Date TBA</p>
+            <h3>Ratha Yatra</h3>
+            <p>A joyful festival of the Lord's chariots, with a procession through the streets and kirtan.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Date TBA</p>
+            <h3>Govardhan Puja</h3>
+            <p>Worship of Govardhan Hill, celebrated the day after Diwali with a grand Annakut feast.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Date TBA</p>
+            <h3>Vyasa Puja</h3>
+            <p>Honoring our spiritual master, Srila Prabhupada, with offerings, kirtan and talks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="donate" aria-labelledby="donate-title">
+      <div class="container">
+        <header class="section-head center">
+          <p class="eyebrow">Seva and donations</p>
+          <h2 id="donate-title">Daily sevas</h2>
+          <p class="lead">Sponsor a daily offering, a festival or a service for the temple. Every seva helps keep the altars, prasadam and programs going.</p>
+        </header>
+        <div class="seva-grid">
+          <article class="seva-card">
+            <p class="kicker">Daily seva</p>
+            <h3>Fruit offering</h3>
+            <p>A fresh fruit offering presented to the Deities each day.</p>
+            <p class="seva-price">₹500 <span>per day</span></p>
+            <a class="btn btn-outline btn-small" href="#">Offer seva</a>
+          </article>
+          <article class="seva-card">
+            <p class="kicker">Daily seva</p>
+            <h3>Flower garland</h3>
+            <p>A fresh flower garland for the Deities, offered every day.</p>
+            <p class="seva-price">₹750 <span>per day</span></p>
+            <a class="btn btn-outline btn-small" href="#">Offer seva</a>
+          </article>
+          <article class="seva-card">
+            <p class="kicker">Daily seva</p>
+            <h3>Raj bhoga</h3>
+            <p>Sponsor the royal noon offering of prasadam to the Deities.</p>
+            <p class="seva-price">₹1,200 <span>per day</span></p>
+            <a class="btn btn-outline btn-small" href="#">Offer seva</a>
+          </article>
+          <article class="seva-card">
+            <p class="kicker">Community</p>
+            <h3>Annadana</h3>
+            <p>Support free prasadam for visitors and devotees.</p>
+            <p class="seva-price">₹5,000 <span>per day</span></p>
+            <a class="btn btn-outline btn-small" href="#">Offer seva</a>
+          </article>
+          <article class="seva-card">
+            <p class="kicker">Community</p>
+            <h3>Sunday feast</h3>
+            <p>Sponsor the community feast shared every Sunday.</p>
+            <p class="seva-price">₹10,000 <span>per Sunday</span></p>
+            <a class="btn btn-outline btn-small" href="#">Offer seva</a>
+          </article>
+          <article class="seva-card">
+            <p class="kicker">Blessings</p>
+            <h3>Vehicle puja</h3>
+            <p>A short puja and blessings for your two or four-wheeler.</p>
+            <p class="seva-price">₹500 <span>per vehicle</span></p>
+            <a class="btn btn-outline btn-small" href="#">Offer seva</a>
+          </article>
+          <article class="seva-card seva-card--accent">
+            <p class="kicker">Any amount</p>
+            <h3>Give what you can</h3>
+            <p>Offer an amount of your choice towards the temple's daily sevas.</p>
+            <p class="seva-price">Your amount</p>
+            <a class="btn btn-primary btn-small" href="#">Donate</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="volunteer" aria-labelledby="volunteer-title">
+      <div class="container two-cards">
+        <article class="feature-card">
+          <p class="kicker">Volunteers</p>
+          <h2 id="volunteer-title">Serve with us</h2>
+          <p>Help with the altar, the kitchen, guest welcome or festival preparations. Share your time and skills in the service of the Lordships.</p>
+          <a class="btn btn-primary" href="#">Volunteer for seva</a>
+        </article>
+        <article class="feature-card feature-dark">
+          <p class="kicker">Youth</p>
+          <h2>ISKCON Youth Forum</h2>
+          <p>For students and young professionals: life skills, stress management and Gita-based workshops in a friendly community.</p>
+          <a class="btn btn-gold" href="#">Join the youth forum</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="visit" aria-labelledby="visit-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Plan your visit</p>
+          <h2 id="visit-title">Visit ISKCON Shivanagar</h2>
+          <p class="lead">Everyone is welcome. Here is how to find us and what to expect when you arrive.</p>
+          <ul class="info-list">
+            <li><strong>Address</strong><span>Temple street address, Shivanagar, City, State, PIN</span></li>
+            <li><strong>Hours</strong><span>Daily, 5:00 AM to 1:00 PM and 4:30 PM to 8:30 PM</span></li>
+            <li><strong>Phone</strong><span><a href="tel:+910000000000">+91 00000 00000</a></span></li>
+            <li><strong>Email</strong><span><a href="mailto:info@example.com">info@example.com</a></span></li>
+          </ul>
+          <ul class="quick-links">
+            <li><a href="#timings">Temple timings</a></li>
+            <li><a href="#darshan">Today's darshan</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#donate">Daily sevas</a></li>
+            <li><a href="#faq">Visitor FAQ</a></li>
+          </ul>
+          <a class="btn btn-primary" href="#">Get directions</a>
+        </div>
+        <div class="map-box" role="img" aria-label="Map placeholder">Google Map goes here</div>
+      </div>
+    </section>
+
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <header class="section-head center">
+          <p class="eyebrow">Visitor FAQ</p>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </header>
+        <div class="faq">
+          <details open>
+            <summary>Where is ISKCON Shivanagar?</summary>
+            <p>The full address and directions are in the Plan your visit section.</p>
+          </details>
+          <details>
+            <summary>What are the temple timings?</summary>
+            <p>Darshan is open daily. See Temple timings for the morning and evening darshan hours and the arati schedule.</p>
+          </details>
+          <details>
+            <summary>Is there a dress code?</summary>
+            <p>Please dress modestly out of respect for the temple. Traditional Indian clothing or conservative western clothing is recommended.</p>
+          </details>
+          <details>
+            <summary>Do I need to remove my footwear?</summary>
+            <p>Yes. Please remove your footwear before entering the temple hall.</p>
+          </details>
+          <details>
+            <summary>How can I offer seva or donate?</summary>
+            <p>Choose a seva in the Daily sevas section, or use the Donations button at the top of the page.</p>
+          </details>
+          <details>
+            <summary>How can I contact the temple?</summary>
+            <p>Call the number in Plan your visit, or send an email to the address listed there.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand"><img class="brand-logo" src="assets/images/logo.png" alt="" width="512" height="443"> ISKCON Shivanagar</p>
+        <p class="muted">Under the guidance of His Divine Grace A.C. Bhaktivedanta Swami Prabhupada, Founder-Acharya of ISKCON. Sharing the teachings of the Bhagavad-gita and the joy of the Holy Name with everyone.</p>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#darshan">Daily darshan</a></li>
+          <li><a href="#timings">Temple timings</a></li>
+          <li><a href="#events">Events and festivals</a></li>
+          <li><a href="#seva">Nitya Seva</a></li>
+          <li><a href="#membership">Life membership</a></li>
+          <li><a href="#faq">Visitor FAQ</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Visit</h3>
+        <ul>
+          <li><a href="#visit">Address and directions</a></li>
+          <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+          <li><a href="mailto:info@example.com">info@example.com</a></li>
+          <li><a href="#volunteer">Volunteer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Participate in seva</h3>
+        <p class="muted">Your contribution supports temple services, devotional activities and community programs.</p>
+        <a class="btn btn-gold btn-small" href="#donate">Offer seva</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span data-year>2026</span> ISKCON Shivanagar. All rights reserved. Hare Krishna.</p>
+        <p><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">YouTube</a> · <a href="#">Privacy</a> · <a href="#">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
