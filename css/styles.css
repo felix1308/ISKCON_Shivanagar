@@ -262,6 +262,10 @@ p {
   box-shadow: 0 0 0 4px rgba(19, 137, 91, 0.18);
 }
 
+.section-head .status-pill {
+  margin: 1.25rem 0 0;
+}
+
 .nav-toggle {
   display: none;
   flex: none;
@@ -1178,7 +1182,7 @@ p {
   }
 }
 
-@media (max-width: 1120px) {
+@media (max-width: 1220px) {
   .nav-toggle {
     display: flex;
   }

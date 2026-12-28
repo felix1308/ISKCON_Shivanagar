@@ -33,6 +33,7 @@ Everything below is sample content. Check each item before publishing:
 - Deity names and descriptions
 - Festival dates ("Date TBA") and descriptions
 - Links marked `href="#"`: Donations, Get directions, Enrol now, Read more, and social media
+- Login button (header): links to https://myiskconaccvercel.vercel.app/login, the accounts app. Change it if the app moves to another domain.
 - Visitor FAQ answers
 
 Today's date updates automatically.
